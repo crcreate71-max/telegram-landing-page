@@ -6,6 +6,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#087bd5">
 <title>Join Our Official Telegram Group</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1853973245931638');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1853973245931638&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
 <style>
 *{box-sizing:border-box}
 body{
@@ -36,17 +57,35 @@ p{font-size:16px;line-height:1.7}
 </style>
 </head>
 <body>
+
 <div class="container">
 <div class="logo">✈️</div>
 <h1>WELCOME TO OUR OFFICIAL GROUP</h1>
 <p>Join our Telegram community and stay connected with us.</p>
+
 <a class="join"
 href="https://t.me/+0sBYtM6dIREzMjBl"
-target="_blank"
-rel="noopener noreferrer">
+id="joinButton">
 🚀 JOIN TELEGRAM NOW
 </a>
+
 <div class="note">Official Telegram Group Invitation</div>
 </div>
+
+<script>
+document.getElementById('joinButton').addEventListener('click', function(e) {
+  e.preventDefault();
+
+  if (this.dataset.clicked === 'true') return;
+  this.dataset.clicked = 'true';
+
+  fbq('track', 'Subscribe');
+
+  setTimeout(function() {
+    window.location.href = 'https://t.me/+0sBYtM6dIREzMjBl';
+  }, 800);
+});
+</script>
+
 </body>
 </html>
